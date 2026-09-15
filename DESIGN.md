@@ -31,7 +31,7 @@ This is the heart of the product. Everything else supports this loop.
 2. **Adopt** — Sponsor a real horse via a monthly tier or one-time gift. This is the one real-world action that starts everything.
 3. **Unlock the Stable** — Adoption opens that horse's in-app home: profile, stats, photo/video timeline, wellness meter.
 4. **Real Events Become Game Events** — Sanctuary staff log real happenings (feeding, vet checks, training wins, a good roll in the mud). Each one lands in the player's feed as a **Care Event Card**.
-5. **Respond** — The player reacts: sends a virtual treat, writes encouragement, completes a bite-size quest (a quiz on horse nutrition, a "guess the breed" challenge, sharing the update). This banks **Care Points**.
+5. **Respond** — The player plays their horse's **Daily Care Simulator**: a couple of minutes of real, tactile mini-games (fill the trough, brush the coat, a quick horse-care check-in — see section 4a) plus reacting to the day's Care Event Card with a virtual treat or encouragement. This banks **Care Points**.
 6. **Level Up** — Care Points build streaks, level the horse's in-app profile, and unlock badges. None of this is fake stat-padding — it's a visible, satisfying wrapper around real ongoing support.
 7. **Loop Widens** — Seasonal quest chains ("Winter Hay Drive," "Vet Fund Sprint") tied to a sanctuary's actual real-world need pull players back in waves, and let them co-sponsor with friends via **Herds** (small sponsor groups).
 
@@ -49,6 +49,23 @@ Discover → Adopt → Unlock Stable → Real Event → Player Responds → Leve
 - **Herds** — small groups (friends, a classroom, a workplace) who co-sponsor one horse and see a shared progress bar. Great for gifting and team fundraisers.
 - **Seasonal Quest Chains** — short campaigns mapped to a sanctuary's real, current need (a vet bill, winter feed, a fencing repair) with a visible real-world funding goal and a fun in-app arc.
 - **Leaderboards, done carefully** — community-level only (total hay funded platform-wide, this month's Herd of the Month). We deliberately avoid horse-vs-horse or donor-vs-donor rankings — see the Ethics section below.
+
+---
+
+## 4a. The Daily Care Simulator — the actual gameplay
+
+This is the part that makes Sanctuary a *game* you play, not a dashboard you glance at. Once a day, per adopted horse, a player opens a short, tactile **care session** — three quick chores standing in for the real ones a sanctuary's staff does every morning. Nothing here is passive scrolling; every task has a real control to press.
+
+| Mini-game | What the player does | What it's standing in for | Points |
+|---|---|---|---|
+| **Fill the trough** | Tap to toss hay, watch the trough fill in real time | The actual morning feeding | +5 |
+| **Brush the coat** | A few brush strokes, coat visibly shines as it fills | Real grooming, which sanctuaries do daily for circulation and bonding | +5 |
+| **Know your horse** | A one-question check-in pulled from real equine care facts | Genuine horse literacy — the whole point is to leave the player a little more horse-savvy, not to trick them | +3–5 (never punished for a wrong guess) |
+| **Turnout walk** *(Phase 2)* | A light tap-rhythm stroll around the paddock | Real daily turnout/exercise time | +5 |
+
+Completing all of today's tasks banks real Care Points, nudges the horse's wellness meter up, and keeps the player's streak alive — with a small celebration, never a countdown or a penalty clock. Skipping a day changes nothing about the horse; it only pauses the *player's* streak, and gently at that. The quiz is deliberately low-stakes: a wrong answer still finishes the task and still earns points, because teaching beats testing.
+
+This loop is what turns "adopt and forget" into "adopt and show up" — a couple of minutes a day, once per horse, that feels like play and quietly funds something real.
 
 ---
 
